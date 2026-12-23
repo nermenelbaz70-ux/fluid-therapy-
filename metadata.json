@@ -1,0 +1,6 @@
+{
+  "name": "IV Fluids: Emergency & Critical Care Case Lab",
+  "description": "Interactive Emergency Medicine and Critical Care IV fluid therapy case lab with 17 clinical scenarios, fluid distribution visualizer, maintenance calculator, reference tables, and assessment quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
